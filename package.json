@@ -1,0 +1,24 @@
+{
+  "name": "file-cloud-subdomain",
+  "version": "1.0.0",
+  "description": "File upload service with subdomain support",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": ["file-upload", "cloud", "subdomain"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "multer": "^1.4.5-lts.1",
+    "cors": "^2.8.5",
+    "shortid": "^2.2.16",
+    "@vercel/blob": "^0.19.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
+
